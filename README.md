@@ -2,6 +2,8 @@
 
 An [OpenCode](https://opencode.ai) plugin that adds per-session shell permission modes with a TUI selector, status indicator, and optional LLM-based auto review.
 
+![Shell permission mode selector](assets/mode-selector.png)
+
 ## Modes
 
 The plugin intercepts `shell` permission evaluations and applies the active mode for the current session:
