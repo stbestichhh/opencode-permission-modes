@@ -10,14 +10,14 @@ The plugin intercepts `shell` permission evaluations and applies the active mode
 | --- | --- |
 | `off` | Denies every shell command in the session. |
 | `ask` | Prompts for approval before every shell command. |
-| `allow` | Runs shell commands without prompting (explicit deny rules still apply). Default. |
-| `auto` | Uses an LLM reviewer (the session's current model, or the default model) to allow or deny each command. Falls back to `ask` if review fails or times out (45s). |
+| `allow` | Runs shell commands without prompting (explicit deny rules still apply). |
+| `auto` | Uses an LLM reviewer (the session's current model, or the default model) to allow or deny each command. Falls back to `ask` if review fails or times out (45s). Default. |
 
 ### How mode resolution works
 
 1. Checks the session's stored mode (`session/<sessionID>`).
 2. If unset, walks up the `parentID` chain so sub-sessions inherit their parent session's mode.
-3. Falls back to the configured `defaultMode` option (defaults to `allow`).
+3. Falls back to the configured `defaultMode` option (defaults to `auto`).
 4. If resolution throws an error, falls back to `ask`.
 
 ## Features

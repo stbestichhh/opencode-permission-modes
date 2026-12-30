@@ -1,7 +1,7 @@
 import { Plugin } from "@opencode/plugin"
 import { isPermissionMode, PermissionModes, type PermissionMode } from "./rpc.ts"
 
-const DEFAULT_MODE: PermissionMode = "allow"
+const DEFAULT_MODE: PermissionMode = "auto"
 const STORAGE_PREFIX = "session/"
 const REVIEW_TIMEOUT_MS = 45_000
 
